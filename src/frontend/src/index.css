@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-vault-border;
+  }
+  body {
+    @apply bg-vault-dark text-gray-100 antialiased;
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-vault-dark;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-700 rounded-full;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg font-medium transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply px-4 py-2 bg-gray-700 hover:bg-gray-600 text-white rounded-lg font-medium transition-colors duration-150;
+  }
+  .btn-danger {
+    @apply px-4 py-2 bg-red-600 hover:bg-red-700 text-white rounded-lg font-medium transition-colors duration-150;
+  }
+  .btn-ghost {
+    @apply px-3 py-1.5 text-gray-400 hover:text-white hover:bg-gray-800 rounded-md transition-colors duration-150;
+  }
+  .input-field {
+    @apply w-full px-3 py-2 bg-vault-dark border border-vault-border rounded-lg text-gray-100 placeholder-gray-500 focus:outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 transition-colors;
+  }
+  .card {
+    @apply bg-vault-card border border-vault-border rounded-xl p-5;
+  }
+  .sidebar-link {
+    @apply flex items-center gap-3 px-3 py-2 text-gray-400 hover:text-white hover:bg-gray-800/60 rounded-lg transition-colors duration-150;
+  }
+  .sidebar-link.active {
+    @apply text-white bg-primary-600/20 border-l-2 border-primary-500;
+  }
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium;
+  }
+  .badge-green {
+    @apply bg-green-900/40 text-green-400;
+  }
+  .badge-yellow {
+    @apply bg-yellow-900/40 text-yellow-400;
+  }
+  .badge-red {
+    @apply bg-red-900/40 text-red-400;
+  }
+  .badge-blue {
+    @apply bg-blue-900/40 text-blue-400;
+  }
+}
